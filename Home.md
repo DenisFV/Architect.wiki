@@ -5,7 +5,7 @@
 Филиппов Денис Викторович, группа 13541/3
 
 ## Оглавление
-1. [Постановка задачи](https://github.com/DenisFV/Architect/wiki/Home/_edit#%D0%9F%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B8)
+1. [Постановка задачи](https://github.com/DenisFV/Architect/wiki#%D0%9F%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B8)
 2. [Варианты использования](https://github.com/DenisFV/Architect/wiki)
 3. [Моделирование](https://github.com/DenisFV/Architect/wiki)
 4. [Слой бизнес-логики](https://github.com/DenisFV/Architect/wiki)
